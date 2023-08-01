@@ -1,6 +1,6 @@
 Welcome to the python-magic wiki!
 
-Результат работы выкладываем в Github https://github.com/eugene-okulik/python_monsters   
+Результат работы выкладываем в Github https://github.com/eugene-okulik/python-magic   
 Для этого:  
 * Переходим в ветку main
 * Получаем последнюю версию ветки (git pull)  
